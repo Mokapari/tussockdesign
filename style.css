@@ -122,6 +122,7 @@ a.card:hover { border-color: var(--accent); }
 .board figure { margin: 0; }
 .board img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 3px; }
 .board figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: .35rem; }
+.board .credit { display: block; font-size: .75rem; opacity: .8; }
 
 /* Reading list */
 .refs { list-style: none; padding-left: 0; }
