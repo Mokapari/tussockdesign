@@ -118,8 +118,8 @@ a.card:hover { border-color: var(--accent); }
 }
 
 /* Image board (src/board/, built by build.py) */
-.board { columns: 2 16rem; column-gap: 1.2rem; margin: 2rem 0; }
-.board figure { break-inside: avoid; margin: 0 0 1.2rem; }
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.2rem; align-items: start; margin: 2rem 0; }
+.board figure { margin: 0; }
 .board img { width: 100%; height: auto; display: block; border-radius: 3px; }
 .board figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: .35rem; }
 
