@@ -118,13 +118,13 @@ a.card:hover { border-color: var(--accent); }
 }
 
 /* Image board (src/board/, built by build.py) */
-.board { --w: min(92vw, 84rem); width: var(--w); margin: 6.5rem 0 3rem calc(50% - var(--w) / 2);
+.board { --w: min(92vw, 84rem); width: var(--w); margin: 9rem 0 3rem calc(50% - var(--w) / 2);
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem 1.5rem; }
-.board figure { margin: 0; width: min(calc(var(--h) * var(--r)), 100%); transform: translateY(var(--y)); }
+.board figure { margin: 0; width: min(var(--wd), 100%); transform: translateY(var(--y)); }
 .board img { width: 100%; height: auto; display: block; border-radius: 2px; }
 @media (max-width: 40rem) {
-  .board { gap: 1rem .8rem; }
-  .board figure { width: min(calc(var(--h) * var(--r) * .55), 100%); transform: none; }
+  .board { gap: 1rem .8rem; margin-top: 2rem; }
+  .board figure { width: min(calc(var(--wd) * .6), 100%); transform: none; }
 }
 .board .credit { display: block; font-size: .75rem; opacity: .8; }
 
