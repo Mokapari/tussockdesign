@@ -135,7 +135,8 @@ a.card:hover { border-color: var(--accent); }
 /* The ask, small to large (The Collaboration, Av 7 Dec) */
 .ask { margin: 2rem 0; }
 .ask svg { width: 100%; height: auto; display: block; font-family: var(--sans, system-ui), sans-serif; }
-.ask-band { fill: var(--paper-2); stroke: var(--accent); stroke-width: 1; }
+.ask-line { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.ask-dot { fill: var(--accent); }
 .ask-head { font-family: var(--serif); font-size: 22px; fill: var(--accent); }
 .ask-item { font-size: 15px; fill: var(--ink); }
 .ask-small { font-size: 13px; fill: var(--ink-soft); }
