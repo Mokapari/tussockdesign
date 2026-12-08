@@ -118,12 +118,25 @@ a.card:hover { border-color: var(--accent); }
 }
 
 /* Image board (src/board/, built by build.py) */
-.board { display: flex; flex-wrap: wrap; gap: .7rem; margin: 2rem 0; }
-.board::after { content: ""; flex-grow: 999; }
-.board figure { margin: 0; flex: var(--r) 1 calc(var(--r) * 12rem); }
+.board { --w: min(92vw, 84rem); width: var(--w); margin: 6.5rem 0 3rem calc(50% - var(--w) / 2);
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem 1.5rem; }
+.board figure { margin: 0; width: min(calc(var(--h) * var(--r)), 100%); transform: translateY(var(--y)); }
 .board img { width: 100%; height: auto; display: block; border-radius: 2px; }
+@media (max-width: 40rem) {
+  .board { gap: 1rem .8rem; }
+  .board figure { width: min(calc(var(--h) * var(--r) * .55), 100%); transform: none; }
+}
 .board .credit { display: block; font-size: .75rem; opacity: .8; }
 
 /* Reading list */
 .refs { list-style: none; padding-left: 0; }
 .refs li { margin-bottom: .7rem; }
+
+/* The ask, small to large (The Collaboration, Av 7 Dec) */
+.ask { margin: 2rem 0; }
+.ask svg { width: 100%; height: auto; display: block; font-family: var(--sans, system-ui), sans-serif; }
+.ask-band { fill: var(--paper-2); stroke: var(--accent); stroke-width: 1; }
+.ask-head { font-family: var(--serif); font-size: 22px; fill: var(--accent); }
+.ask-item { font-size: 15px; fill: var(--ink); }
+.ask-small { font-size: 13px; fill: var(--ink-soft); }
+.ask-mid { font-size: 14px; fill: var(--ink-soft); font-style: italic; }
