@@ -141,3 +141,15 @@ a.card:hover { border-color: var(--accent); }
 .ask-item { font-size: 15px; fill: var(--ink); }
 .ask-small { font-size: 13px; fill: var(--ink-soft); }
 .ask-mid { font-size: 14px; fill: var(--ink-soft); font-style: italic; }
+
+/* The twelve areas: question, work, chapters (The Research, Av 9 Dec) */
+.area { list-style: none; padding: 0 0 0 1rem; border-left: 2px solid var(--line); font-size: .95rem; }
+.area b { display: block; font-weight: 600; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.area li { margin-bottom: .5rem; }
+
+/* Year one beside year two (Year two, Av 9 Dec) */
+.table { overflow-x: auto; margin: 1.5rem 0 2rem; }
+.table table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+.table th, .table td { text-align: left; vertical-align: top; padding: .55rem .8rem .55rem 0; border-bottom: 1px solid var(--line); }
+.table thead th { font-family: var(--serif); font-weight: normal; font-size: 1.1rem; border-bottom: 2px solid var(--accent); }
+.table tbody th { font-weight: 600; color: var(--ink-soft); }
