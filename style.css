@@ -156,3 +156,11 @@ a.card:hover { border-color: var(--accent); }
 
 hr.divider { border: 0; border-top: 1px solid var(--line); margin: 3rem 0 0; }
 hr.divider + h2 { margin-top: 2rem; }
+
+/* Scales of response: each rung wider than the last */
+.ladder { list-style: none; padding: 0; margin: 1.2rem 0 2rem; counter-reset: rung; }
+.ladder li { counter-increment: rung; margin: 0 0 .45rem; }
+.ladder .rung { display: block; width: var(--w); min-width: 15rem; max-width: 100%; box-sizing: border-box; border-left: 3px solid var(--accent); background: var(--paper-2); padding: .45rem .8rem; font-size: .95rem; color: var(--ink-soft); }
+.ladder .rung::before { content: counter(rung); color: var(--accent); font-size: .8rem; margin-right: .6rem; }
+.ladder b { color: var(--ink); font-weight: 600; margin-right: .3rem; }
+@media (max-width: 640px) { .ladder .rung { width: 100%; } }
