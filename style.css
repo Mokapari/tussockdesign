@@ -170,3 +170,9 @@ hr.divider + h2 { margin-top: 2rem; }
 .yr-pm { fill: var(--accent); }
 .yr-line { stroke: var(--ink-soft); stroke-width: 1.5; fill: none; }
 .yr-dot { fill: var(--ink); }
+
+/* The fifteen deep chapters of the first edition (Av, 14 Dec) */
+.deep-mark, .parts li.deep > b::before { color: var(--accent); }
+.parts ul li.deep { position: relative; }
+.parts li.deep > b::before { content: "\25CF"; position: absolute; left: -1.1rem; font-size: .7rem; top: .3rem; }
+.deep-mark { font-size: .7rem; vertical-align: .1rem; }
