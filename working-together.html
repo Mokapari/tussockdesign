@@ -6,7 +6,7 @@
 <title>The Collaboration | Tussock Design</title>
 <meta name="description" content="A proposal for resilient homes in New Zealand: a year of design research ending in the NZ Resilient Design Handbook, then three Case Study Houses.">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="style.css?v=d72b9ade">
+<link rel="stylesheet" href="style.css?v=f9f189e6">
 </head>
 <body class="page-working-together">
 <header class="top">
@@ -16,7 +16,7 @@
   </div>
 </header>
 <main class="wrap">
-<div class="intro"><figure class="sketch"><img src="tussock.jpg?v=d72b9ade" width="1047" height="1100" alt="Pencil sketch of a tussock"></figure><h1>What you get from year one</h1></div>
+<div class="intro"><figure class="sketch"><img src="tussock.jpg?v=f9f189e6" width="1047" height="1100" alt="Pencil sketch of a tussock"></figure><h1>What you get from year one</h1></div>
 
 <p class="lead">I'd see you as both my client and my mentor. The work would answer to you, and your experience would keep it grounded in what can actually get built.</p>
 
@@ -58,18 +58,61 @@
 <p>This proposal and our monthly meetings give the year its structure. Your mentorship is the anchor: a check-in each month that keeps the work grounded and on track.</p>
 
 <figure class="ask">
-<svg viewBox="0 0 720 290" role="img" aria-label="A line that starts low with a small ask from you and rises to a large return for me.">
-  <path d="M40 250 C 270 250, 380 185, 450 40" class="ask-line"/>
-  <circle cx="40" cy="250" r="3.5" class="ask-dot"/>
-  <circle cx="450" cy="40" r="6" class="ask-dot"/>
-  <text x="40" y="172" class="ask-head">From you</text>
-  <text x="40" y="200" class="ask-item">One afternoon a month</text>
-  <text x="40" y="222" class="ask-item">A year's wage</text>
-  <text x="480" y="46" class="ask-head">For me</text>
-  <text x="480" y="80" class="ask-item">Research I've long wanted to do</text>
-  <text x="480" y="104" class="ask-item">The Handbook</text>
-  <text x="480" y="128" class="ask-item">The last step to residency</text>
-  <text x="480" y="152" class="ask-item">A life and practice in New Zealand</text>
+<svg viewBox="0 0 740 190" role="img" aria-label="The year from March 2027 to February 2028 as twelve months, each with one thin gold afternoon marked: what I'm asking of you. A line runs on from the year to the Handbook, to residency in October 2028, and on to a life and practice in New Zealand.">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#55605a" stop-opacity="1"/>
+      <stop offset="1" stop-color="#55605a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="40" y="34" class="ask-head">From you</text>
+  <text x="40" y="58" class="ask-item">One afternoon a month, and a year's wage</text>
+
+  <!-- the year: twelve months, one afternoon in each -->
+  <g>
+    <rect x="40"  y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="70"  y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="100" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="130" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="160" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="190" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="220" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="250" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="280" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="310" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="340" y="84" width="28" height="44" class="yr-cell"/>
+    <rect x="370" y="84" width="28" height="44" class="yr-cell"/>
+  </g>
+  <g>
+    <rect x="53"  y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="83"  y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="113" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="143" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="173" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="203" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="233" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="263" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="293" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="323" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="353" y="84" width="2" height="44" class="yr-pm"/>
+    <rect x="383" y="84" width="2" height="44" class="yr-pm"/>
+  </g>
+  <text x="40" y="148" class="ask-small">March 2027</text>
+  <text x="398" y="148" class="ask-small" text-anchor="end">February 2028</text>
+  <text x="40" y="172" class="ask-item">Twelve afternoons in a year</text>
+
+  <!-- and on: the Handbook, residency, a life -->
+  <text x="430" y="34" class="ask-head">For me</text>
+  <text x="430" y="58" class="ask-item">Research I've long wanted to do</text>
+  <line x1="398" y1="106" x2="600" y2="106" class="yr-line"/>
+  <line x1="600" y1="106" x2="716" y2="106" stroke="url(#fade)" stroke-width="1.5"/>
+  <circle cx="425" cy="106" r="4" class="yr-dot"/>
+  <circle cx="545" cy="106" r="6" class="yr-dot"/>
+  <text x="425" y="148" class="ask-item">The Handbook</text>
+  <text x="545" y="88" class="ask-item">Residency</text>
+  <text x="545" y="148" class="ask-small">October 2028</text>
+  <text x="716" y="172" class="ask-item" text-anchor="end">A life and practice in New Zealand</text>
 </svg>
 </figure>
 

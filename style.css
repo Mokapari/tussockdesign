@@ -164,3 +164,9 @@ hr.divider + h2 { margin-top: 2rem; }
 .ladder .rung::before { content: counter(rung); color: var(--accent); font-size: .8rem; margin-right: .6rem; }
 .ladder b { color: var(--ink); font-weight: 600; margin-right: .3rem; }
 @media (max-width: 640px) { .ladder .rung { width: 100%; } }
+
+/* The ask as a year, then a life (Av, 14 Dec): twelve months, one afternoon in each, the line running on */
+.yr-cell { fill: var(--paper-2); }
+.yr-pm { fill: var(--accent); }
+.yr-line { stroke: var(--ink-soft); stroke-width: 1.5; fill: none; }
+.yr-dot { fill: var(--ink); }
