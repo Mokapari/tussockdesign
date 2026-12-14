@@ -180,3 +180,4 @@ hr.divider + h2 { margin-top: 2rem; }
 /* The Readings: the four group headers sit above the h2s, so they read larger (Av, 14 Dec) */
 .reading-group { font-family: var(--serif); font-size: 1.95rem; letter-spacing: 0; line-height: 1.25; border-top: 1px solid var(--line); padding-top: 1.4rem; margin: 3.4rem 0 .4rem; }
 .reading-group + .soft { margin-top: 0; }
+.deep-ch::before { content: "\25CF\00a0"; color: var(--accent); font-size: .7rem; vertical-align: .1rem; }
